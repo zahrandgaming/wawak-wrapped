@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine Wrapped 2026 💕</title>
+    <meta name="description" content="Buat Valentine's Wrapped kamu sendiri - love story recap gaya Spotify Wrapped">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- WRAPPED SLIDES SECTION -->
+    <section id="wrapped-section" class="section active">
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <!-- Slides Container -->
+        <div class="slides-container" id="slidesContainer">
+
+            <!-- Slide 0: Intro -->
+            <div class="slide slide-intro" data-slide="0">
+                <div class="slide-content">
+                    <div class="intro-sparkle animate-item" data-delay="0">✨</div>
+                    <h1 class="intro-title animate-item" data-delay="200">
+                        <span class="text-reveal">Kisah</span>
+                        <span class="text-reveal">My</span>
+                        <span class="text-reveal">Kitaa</span>
+                    </h1>
+                    <div class="intro-year animate-item" data-delay="600">2026</div>
+                    <p class="intro-subtitle animate-item" data-delay="900">Valentine Wrapped Experience</p>
+                    <div class="intro-names animate-item" data-delay="1200">
+                        <span id="displayYourName"></span>
+                        <span class="heart-divider">💕</span>
+                        <span id="displayPartnerName"></span>
+                    </div>
+                    <p class="tap-hint animate-item" data-delay="1800">Tap untuk lanjut</p>
+                </div>
+            </div>
+
+            <!-- Slide 1: Days Together -->
+            <div class="slide slide-stats" data-slide="1">
+                <div class="slide-content">
+                    <p class="stat-label animate-item" data-delay="0">Kita sudah jatuh cinta selama</p>
+                    <div class="big-number animate-item count-up" data-delay="300" id="daysTogether">0</div>
+                    <p class="stat-unit animate-item" data-delay="500">hari</p>
+                    <div class="stat-breakdown animate-item" data-delay="700">
+                        <div class="stat-item">
+                            <span class="stat-value" id="monthsTogether">0</span>
+                            <span class="stat-name">bulan</span>
+                        </div>
+                        <div class="stat-divider">•</div>
+                        <div class="stat-item">
+                            <span class="stat-value" id="yearsTogether">0</span>
+                            <span class="stat-name">tahun</span>
+                        </div>
+                    </div>
+                    <p class="slide-commentary animate-item" data-delay="900" id="commentaryDays"></p>
+                </div>
+            </div>
+
+            <!-- Slide 2: Avg Dating Hours -->
+            <div class="slide slide-avg-hours" data-slide="2">
+                <div class="slide-content">
+                    <p class="stat-label animate-item" data-delay="0">Rata-rata tiap date kita</p>
+                    <div class="big-number animate-item" data-delay="300" id="displayAvgHours">0</div>
+                    <p class="stat-unit animate-item" data-delay="500">jam</p>
+                    <div class="stat-breakdown animate-item" data-delay="700">
+                        <div class="stat-item">
+                            <span class="stat-value" id="totalDateHours">0</span>
+                            <span class="stat-name">total jam date</span>
+                        </div>
+                    </div>
+                    <p class="slide-commentary animate-item" data-delay="900" id="commentaryAvgHours"></p>
+                </div>
+            </div>
+
+            <!-- Slide 3: Date Counter -->
+            <div class="slide slide-dates" data-slide="3">
+                <div class="slide-content">
+                    <p class="stat-label animate-item" data-delay="0">Kita udah ngedate kurang lebih</p>
+                    <div class="big-number animate-item count-up" data-delay="300" id="displayDateCount">0</div>
+                    <p class="stat-unit animate-item" data-delay="500">kali</p>
+                    <p class="fun-comparison animate-item" data-delay="700" id="funComparison"></p>
+                    <p class="slide-commentary animate-item" data-delay="900" id="commentaryDates"></p>
+                </div>
+            </div>
+
+            <!-- Slide 4: Total WA Chats -->
+            <div class="slide slide-wa-chats" data-slide="4">
+                <div class="slide-content">
+                    <div class="slide-emoji animate-item" data-delay="0">💬</div>
+                    <p class="stat-label animate-item" data-delay="200">Total chat WhatsApp kita</p>
+                    <div class="big-number animate-item count-up" data-delay="400" id="displayWaChats">0</div>
+                    <p class="stat-unit animate-item" data-delay="600">pesan</p>
+                    <p class="slide-commentary animate-item" data-delay="800" id="commentaryWa"></p>
+                </div>
+            </div>
+
+            <!-- Slide 5: Total Huruf Chattan -->
+            <div class="slide slide-calls" data-slide="5">
+                <div class="slide-content">
+                    <div class="slide-emoji animate-item" data-delay="0">✍️</div>
+                    <p class="stat-label animate-item" data-delay="200">Total huruf yang kita ketik</p>
+                    <div class="big-number animate-item count-up" data-delay="400" id="displayCalls">0</div>
+                    <p class="stat-unit animate-item" data-delay="600">huruf</p>
+                    <p class="slide-commentary animate-item" data-delay="800" id="commentaryCalls"></p>
+                </div>
+            </div>
+
+            <!-- Slide 6: SillyTavern Chat -->
+            <div class="slide slide-sillytavern" data-slide="6">
+                <div class="slide-content">
+                    <div class="slide-emoji animate-item" data-delay="0">🤖</div>
+                    <p class="stat-label animate-item" data-delay="200">Chat di SillyTavern</p>
+                    <div class="big-number animate-item count-up" data-delay="400" id="displaySillyTavern">0</div>
+                    <p class="stat-unit animate-item" data-delay="600">chat</p>
+                    <p class="slide-commentary animate-item" data-delay="800" id="commentarySilly"></p>
+                </div>
+            </div>
+
+            <!-- Slide 7: Mini Notes -->
+            <div class="slide slide-notes" data-slide="7">
+                <div class="slide-content">
+                    <div class="notes-envelope animate-item" data-delay="0">💌</div>
+                    <p class="notes-label animate-item" data-delay="200">Catatan Kecil</p>
+                    <div class="notes-card animate-item" data-delay="400">
+                        <p class="notes-text" id="displayMiniNotes"></p>
+                    </div>
+                    <p class="notes-from animate-item" data-delay="700">— dengan cinta 💕</p>
+                </div>
+            </div>
+
+            <!-- Slide 8: Moment 1 -->
+            <div class="slide slide-moment" data-slide="8">
+                <div class="slide-content">
+                    <div class="moment-number animate-item" data-delay="0">#1</div>
+                    <p class="moment-label animate-item" data-delay="200">Momen Favorit</p>
+                    <h2 class="moment-text animate-item typewriter" data-delay="400" id="displayMoment1"></h2>
+                    <div class="moment-decoration animate-item" data-delay="800">✨</div>
+                </div>
+            </div>
+
+            <!-- Slide 9: Moment 2 -->
+            <div class="slide slide-moment-2" data-slide="9">
+                <div class="slide-content">
+                    <div class="moment-number animate-item" data-delay="0">#2</div>
+                    <p class="moment-label animate-item" data-delay="200">Momen Favorit</p>
+                    <h2 class="moment-text animate-item typewriter" data-delay="400" id="displayMoment2"></h2>
+                    <div class="moment-decoration animate-item" data-delay="800">💫</div>
+                </div>
+            </div>
+
+            <!-- Slide 10: Moment 3 -->
+            <div class="slide slide-moment-3" data-slide="10">
+                <div class="slide-content">
+                    <div class="moment-number animate-item" data-delay="0">#3</div>
+                    <p class="moment-label animate-item" data-delay="200">Momen Favorit</p>
+                    <h2 class="moment-text animate-item typewriter" data-delay="400" id="displayMoment3"></h2>
+                    <div class="moment-decoration animate-item" data-delay="800">🌟</div>
+                </div>
+            </div>
+
+            <!-- Slide 11: Lagu Seasons -->
+            <div class="slide slide-seasons" data-slide="11">
+                <div class="slide-content">
+                    <div class="seasons-icon animate-item" data-delay="0">🎵</div>
+                    <p class="seasons-label animate-item" data-delay="200">Lagu yang nemenin kisah kita</p>
+                    <h2 class="seasons-title animate-item" data-delay="400">Seasons</h2>
+                    <p class="seasons-artist animate-item" data-delay="600">wave to earth</p>
+                    <div class="seasons-visualizer animate-item" data-delay="800">
+                        <div class="viz-bar"></div>
+                        <div class="viz-bar"></div>
+                        <div class="viz-bar"></div>
+                        <div class="viz-bar"></div>
+                        <div class="viz-bar"></div>
+                        <div class="viz-bar"></div>
+                        <div class="viz-bar"></div>
+                        <div class="viz-bar"></div>
+                        <div class="viz-bar"></div>
+                    </div>
+                    <p class="seasons-lyric animate-item" data-delay="1000">"If I could be by your side,I'll give you
+                        all my life my seasons~"</p>
+                </div>
+            </div>
+
+            <!-- Slide 12: Closing -->
+            <div class="slide slide-closing" data-slide="12">
+                <div class="slide-content">
+                    <div class="closing-hearts animate-item" data-delay="0">💕</div>
+                    <h1 class="closing-title animate-item" data-delay="300">
+                        <span class="text-reveal">Semoga</span>
+                        <span class="text-reveal">Kita</span>
+                        <span class="text-reveal">Bersama</span>
+                    </h1>
+                    <div class="closing-years animate-item" data-delay="700">Selamanyaa</div>
+                    <p class="closing-message animate-item" data-delay="1000">
+                        aku & wawakku yang tercayangg 💕
+                    </p>
+                    <p class="closing-year animate-item" data-delay="1200">Valentine's Day 2026</p>
+                    <button class="restart-btn animate-item" data-delay="1500" id="restartBtn">Ulang Lagi 💕</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation Hint -->
+        <div class="nav-hint">
+            <span class="nav-left">← Sebelumnya</span>
+            <span class="nav-right">Selanjutnya →</span>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
